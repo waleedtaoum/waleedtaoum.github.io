@@ -1,7 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Mail, MapPin, Globe, LinkedinIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import researcherImage from "@/assets/wt-portrait.webp";
+import researcherImage from "@/assets/profile-photo.webp";
 import { ArxivIcon, GoogleScholarIcon, OrcidIcon, ResearchGateIcon, SsrnIcon } from "@/components/BrandIcons";
 import {
   ACADEMIA_END_YEAR,

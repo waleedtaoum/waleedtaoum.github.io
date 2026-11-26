@@ -1,7 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { LinkedinIcon, Mail, MapPin, Send } from "lucide-react";
-import researcherImage from "@/assets/wt-portrait.webp";
+import researcherImage from "@/assets/profile-photo.webp";
 import { LINKEDIN_URL, QUANT_EMAIL, headline, profile } from "@/data/quant";
 import WorkRightsBadge from "@/components/quant/WorkRightsBadge";
 import { withItalics } from "@/lib/withItalics";
