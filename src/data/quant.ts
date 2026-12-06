@@ -9,7 +9,7 @@ export const headline = {
   tagline: ["Derivatives pricing and hedging", "Interest rates · SOFR · Python"],
   location: "London, United Kingdom",
   // Shown prominently: right to work is one of the first things UK recruiters check.
-  workRights: { title: "UK ILR", details: ["Full right to work", "No sponsorship required"] },
+  workRights: { title: "UK ILR · EU citizen", details: ["Full right to work in the UK and EU", "No sponsorship required"] },
 };
 
 // Text between *asterisks* is shown in italics.
