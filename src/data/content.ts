@@ -117,4 +117,5 @@ export const talks: Talk[] = [
 export const awards = [
   { name: "Financial Mathematics Project Prize", year: "2020", description: "Best MSc thesis of the year" },
   { name: "Scholarship for Doctoral Studies", year: "2021", description: "UKRI / EPSRC Scholarship" },
+  { name: "Peter Carr Memorial Awards", year: "2026", description: "Second place, poster competition at Quantminds 2026, London" },
 ];
