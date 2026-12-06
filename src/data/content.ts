@@ -68,6 +68,15 @@ export type Talk = {
 
 export const talks: Talk[] = [
   {
+    title: "Optimal Pricing and Hedging of SOFR Derivatives",
+    event: "QuantMinds International 2026",
+    date: "November 2026",
+    venue: "InterContinental London – The O2",
+    location: "London, United Kingdom",
+    type: "Poster",
+    status: "completed",
+  },
+  {
     title: "Statistical Modeling of SOFR Term Structure",
     event: "Vienna Congress on Mathematical Finance",
     date: "July 2025",
@@ -117,5 +126,5 @@ export const talks: Talk[] = [
 export const awards = [
   { name: "Financial Mathematics Project Prize", year: "2020", description: "Best MSc thesis of the year" },
   { name: "Scholarship for Doctoral Studies", year: "2021", description: "UKRI / EPSRC Scholarship" },
-  { name: "Peter Carr Memorial Awards", year: "2026", description: "Second place, poster competition at Quantminds 2026, London" },
+  { name: "Peter Carr Memorial Awards", year: "2026", description: "Second place, poster competition at QuantMinds International 2026, London" },
 ];
